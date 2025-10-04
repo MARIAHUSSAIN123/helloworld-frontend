@@ -6,9 +6,10 @@ function App() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/hello")
-      .then((res) => setMessage(res.data.message))
-      .catch((err) => console.error("Error:", err));
+ axios
+  .get("https://my-backend.onrender.com/api/hello")
+  .then((res) => setMessage(res.data.message))
+  .catch((err) => console.error("Error:", err));
   }, []);
 
   return (
