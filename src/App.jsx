@@ -7,7 +7,7 @@ function App() {
   useEffect(() => {
     axios
  axios
-  .get("https://my-backend.onrender.com/api/hello")
+  .get("https://hello-world-delta-pink.vercel.app/api/hello")
   .then((res) => setMessage(res.data.message))
   .catch((err) => console.error("Error:", err));
   }, []);
